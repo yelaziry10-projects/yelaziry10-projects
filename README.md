@@ -29,6 +29,7 @@ A native in-game music player modification for Marvel's Spider-Man Remastered.
 **Technologies:** C++, DirectX 12, XAudio2, Dear ImGui, MinHook
 
 ### [GTA IV UnifiedSwitch](https://github.com/yelaziry10-projects/gtaiv-unifiedswitch)
+### [PlaylistManager](https://github.com/yelaziry10-projects/PlaylistManager)
 
 A custom character-switching system featuring mission detection, save management, controller integration, and graphical overlays.
 
